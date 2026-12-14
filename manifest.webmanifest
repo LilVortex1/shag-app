@@ -1,14 +1,19 @@
 {
-  "name": "ШАГ — живые впечатления",
+  "name": "ШАГ 0.4 — Тропа открытий",
   "short_name": "ШАГ",
   "description": "Игровой тренажёр жизненных впечатлений, общения и смелости.",
   "lang": "ru",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#101217",
-  "theme_color": "#111318",
+  "background_color": "#0e1118",
+  "theme_color": "#171d27",
   "icons": [
-    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
   ]
 }
